@@ -7,7 +7,7 @@
 #include <linux/slab.h>
 #include <linux/ktime.h>
 
-MODULE_AUTHOR("Ім'я Прізвище <email@example.com>");
+MODULE_AUTHOR("Chigarev Oleksandr <zerfeayt@gmail.com>");
 MODULE_DESCRIPTION("Hello, world with parameter and event list");
 MODULE_LICENSE("Dual BSD/GPL");
 
